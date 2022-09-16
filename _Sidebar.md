@@ -5,7 +5,6 @@
 <details>
 <summary>📝 Study</summary>
 <ul>
-<li>[[SPA에서의 SSR]]</li>
 <li>[[axios vs fetch]]</li>
 <li>[[getServerSideRrops vs getStaticProps]]</li>
 <li>[[useQuery]]</li>
