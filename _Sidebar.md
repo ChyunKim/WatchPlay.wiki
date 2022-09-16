@@ -14,8 +14,10 @@
 
 <details>
 <summary>👀 회고</summary>
+<ul>
 <li>[[typescript error]]</li>
 <li>[[useQuery와 Next.js 같이 사용]]</li>
 <li>[[search 페이지 error]]</li>
+</ul>
 </details>
 
