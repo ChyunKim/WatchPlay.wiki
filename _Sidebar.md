@@ -1,14 +1,12 @@
 ## 📌 Project
 
-[[개발배경]]
+- [[개발배경]]
 
-<details>
-<summary>📝Study</summary>
+- 📝Study
 <ul>
 <li>[[axios vs fetch]]</li>
 <li>[[typescript error]]</li>
 <li>[[useQuery 사용]]</li>
 <li>[[search 페이지 error]]</li>
 </ul>
-</details>
 
