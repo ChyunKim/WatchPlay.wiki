@@ -6,8 +6,8 @@
 <summary>📝 Study</summary>
 <ul>
 <li>[[CSR, SSR]]</li>
-<li>[[Axios vs fetch]]</li>
-<li>[[getServerSideRrops]]</li>
+<li>[[axios vs fetch]]</li>
+<li>[[getServerSideRrops vs getStaticProps]]</li>
 <li>[[useQuery]]</li>
 </ul>
 </details>
