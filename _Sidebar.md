@@ -1,2 +1,2 @@
-[[Home]]
-- [[WatchPlay]]
+[[📍Project]]
+- [[[개발개요]]]
