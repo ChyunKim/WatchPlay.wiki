@@ -3,8 +3,7 @@
 [[개발배경]]
 
 <details>
-<summary>📝Study</summary>
-<ul>
+📝Study
 <li>[[axios vs fetch]]</li>
 <li>[[typescript error]]</li>
 <li>[[useQuery 사용]]</li>
