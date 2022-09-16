@@ -3,7 +3,7 @@
 [[개발배경]]
 
 <details>
-<summary>📝 Study</summary>
+<summary>📝회고</summary>
 <ul>
 <li>[[axios vs fetch]]</li>
 <li>[[typescript error]]</li>
