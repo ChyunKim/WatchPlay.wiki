@@ -1,6 +1,7 @@
 ## 📌 Project
 
 - [[개발배경]]
+
 - 📝Study
   - [[axios vs fetch]]
   - [[typescript error]]
