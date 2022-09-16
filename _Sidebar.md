@@ -4,7 +4,5 @@
 
 - 📝 _study_
   - [[axios vs fetch]]
-  - [[typescript error]]
   - [[useQuery 사용]]
-  - [[search 페이지 error]]
 
