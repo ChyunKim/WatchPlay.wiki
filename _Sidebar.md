@@ -1,12 +1,14 @@
 ## 📌 Project
+
 [[개발배경]]
-<br>
 
-Study
-- [[axios vs fetch]]
-- [[typescript error]]
-- [[useQuery 사용]]
-- [[search 페이지 error]]
-
-
+<details>
+<summary>📝Study</summary>
+<ul>
+<li>[[axios vs fetch]]</li>
+<li>[[typescript error]]</li>
+<li>[[useQuery 사용]]</li>
+<li>[[search 페이지 error]]</li>
+</ul>
+</details>
 
