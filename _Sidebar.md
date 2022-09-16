@@ -7,7 +7,7 @@
 <ul>
 <li>[[axios vs fetch]]</li>
 <li>[[typescript error]]</li>
-<li>[[useQuery와 Next.js 같이 사용]]</li>
+<li>[[useQuery 사용]]</li>
 <li>[[search 페이지 error]]</li>
 </ul>
 </details>
