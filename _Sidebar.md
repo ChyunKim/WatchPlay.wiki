@@ -1,7 +1,13 @@
 ## 📌 Project
 
-[[개발배경]]
+- [[개발배경]]
 
-### 📝 Study
+<details>
+<summary>Study</summary>
 - [[CSR, SSR]]
-- 
+</details>
+
+<details>
+<summary>회고</summary>
+- [[typescript error]]
+</details>
