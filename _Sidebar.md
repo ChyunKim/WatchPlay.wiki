@@ -1,8 +1,7 @@
 ## 📌 Project
 [[개발배경]]
 
-📝Study
-<ul>
+<ul>📝Study
 <li>[[axios vs fetch]]</li>
 <li>[[typescript error]]</li>
 <li>[[useQuery 사용]]</li>
