@@ -1,6 +1,6 @@
 📍Project
 
-- [[개발배경]]
+[[개발배경]]
 <details>
 <summary>여기를 눌러주세요</summary>
 <div markdown="1">       
