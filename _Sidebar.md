@@ -2,7 +2,7 @@
 
 - [[개발배경]]
 
-- 📝Study
+- 📝 _study_
   - [[axios vs fetch]]
   - [[typescript error]]
   - [[useQuery 사용]]
