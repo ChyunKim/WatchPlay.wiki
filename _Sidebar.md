@@ -4,5 +4,4 @@
 
 - 📝 _study_
   - [[axios vs fetch]]
-  - [[useQuery 사용]]
   - [[Next.js Api 사용]]
